@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<title>Dahod Drive · દાહોદ</title><link rel="stylesheet" href="style.css">
+</head><body>
+<canvas id="world"></canvas>
+<div id="boot">Loading Dahod…</div>
+<script>window.addEventListener('error',e=>{let b=document.querySelector('#boot');b.hidden=false;b.textContent=e.message||'An asset failed to load. Extract the entire game folder first.'})</script>
+<div id="hud">
+<header><span class="mark"><svg viewBox="0 0 32 32"><path d="M4 28L14 4h-4L0 28m32 0L22 4h-4l10 24M15 6h2v6h-2zm-1 12h4v10h-4z" fill="currentColor" stroke="none"/></svg></span><div>DAHOD <i>DRIVE</i><small id="clock"></small></div></header>
+<nav>
+<button id="map" title="City map · M" aria-label="City map"><svg viewBox="0 0 24 24"><path d="M3 5l6-2 6 2 6-2v16l-6 2-6-2-6 2zM9 3v16m6-14v16"/></svg></button>
+<button id="cam" title="Camera · C" aria-label="Camera"><svg viewBox="0 0 24 24"><path d="M3 7h4l2-3h6l2 3h4v13H3z"/><circle cx="12" cy="13" r="4"/></svg></button>
+<button id="pause" title="Pause · Esc" aria-label="Pause"><svg viewBox="0 0 24 24"><path d="M8 4v16m8-16v16" stroke-width="4"/></svg></button>
+</nav>
+<div id="gps" class="glass" hidden><b id="turn"></b><span id="remain"></span></div>
+<div id="dash" class="glass"><canvas id="mini" width="380" height="328" title="Open map"></canvas><strong id="street"></strong><small id="area"></small></div>
+<div id="meter" class="glass"><div><b id="gear">1</b><span id="speed">0</span><small>KM/H</small></div><div class="bar"><div id="rev"></div></div><div id="stats"><span id="odo"></span><span id="rpm"></span></div></div>
+<div id="surveyInfo" class="glass" hidden></div><div id="hint" class="glass">WASD / arrows &nbsp; Drive　 Space &nbsp; Handbrake　 M &nbsp; Map　 Esc &nbsp; Settings</div>
+</div>
+<div id="touch"><div><button data-key="a">◀</button><button data-key="d">▶</button></div><div><button data-key=" ">P</button><button data-key="s">▼</button><button data-key="w">▲</button></div></div>
+<div id="toast" class="glass" hidden></div>
+<section id="atlas" hidden>
+<canvas id="big"></canvas>
+<aside class="glass">
+<div class="row"><h2>Explore Dahod</h2><button id="closeMap" aria-label="Close map">✕</button></div>
+<input id="search" type="search" placeholder="Search or paste lat, lon" aria-label="Search places">
+<select id="category" aria-label="Category"><option value="">All places</option></select>
+<div id="results"></div>
+<div id="details">Choose a destination or tap the map</div>
+<div class="row"><button id="navigate" class="primary" disabled>Drive route</button><button id="travel" disabled>Fast travel</button></div>
+<div class="row"><button id="tour">City tour</button><button id="clear">Clear route</button></div>
+</aside>
+<div id="tools" class="glass"><button id="zoomIn" aria-label="Zoom in">＋</button><button id="zoomOut" aria-label="Zoom out">−</button><button id="center">Locate</button><button id="orient">North up</button><button id="theme">Light</button></div>
+<div id="legend" class="glass"> <i>━</i> GPS　<span>━</span> Bridge　<b>┄</b> Underpass　╫ Rail　 · · Restricted<br>
+<a id="pano" target="_blank" rel="noopener">Street View ↗</a>　<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a></div>
+</section>
+<section id="menu" hidden><main class="glass">
+<div class="row"><h2>Drive paused</h2><button id="resume" class="primary">Resume</button></div>
+<label>Steering sensitivity <input id="sensitivity" type="range" min=".5" max="1.55" step=".05" value="1"></label>
+<label>Graphics<select id="quality"><option>Low</option><option selected>Medium</option><option>High</option><option>Ultra</option></select></label>
+<label>Weather<select id="weather"><option>Clear</option><option>Cloudy</option><option>Rain</option></select></label>
+<label>Time of day<input id="time" type="range" min="0" max="23.99" step=".01" value="16.6"></label>
+<label>Day cycle<input id="cycle" type="checkbox" checked></label>
+<label>Traffic<input id="traffic" type="checkbox" checked></label>
+<label>Audio<input id="sound" type="checkbox"></label>
+<label>Show coordinates and OSM way<input id="survey" type="checkbox"></label>
+<label>Show HUD<input id="display" type="checkbox" checked></label>
+<div class="row"><button id="reset">Recover</button><button id="lights">Lights</button><button id="full">Fullscreen</button></div>
+<p>WASD or arrows to drive · Space handbrake · C camera · Drag to look · Scroll to zoom · B look back · H horn · L lights · R recover · M map · U HUD · Esc pause</p>
+<p id="perf"></p>
+<p>OSM streets · estimated grades, widths and architecture · incomplete coverage · simulation only</p>
+</main></section>
+<div id="cockpit" hidden><div></div></div><div id="hood" hidden></div>
+<script src="vendor/three.js"></script><script src="data/city.js"></script>
+<script src="src/geo.js"></script><script src="src/navigation.js"></script><script src="src/vehicle.js"></script><script src="src/camera.js"></script>
+<script src="src/map.js"></script><script src="src/assets.js"></script><script src="src/streets.js"></script><script src="src/architecture.js"></script><script src="src/world.js"></script>
+<script src="src/traffic.js"></script><script src="src/audio.js"></script><script src="src/main.js"></script>
+</body></html>

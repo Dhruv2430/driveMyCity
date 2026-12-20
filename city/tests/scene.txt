@@ -1,0 +1,10 @@
+{
+  meshes: 342,
+  instances: 10715,
+  camera: [ -616.4096347647319, 10.55, -1017.3266921223974 ]
+}
+accelerated to 42
+Turn around · 0 m Chakaliya Road underbridge · 1.97 km · ~5 min
+Scene and UI smoke checks passed, no GPU or browser involved.
+Gate groups 2 closed and reopened true true
+Coordinate search, heading-up, zoom, theme and mobile canvas size passed

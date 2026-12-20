@@ -1,0 +1,52 @@
+:root{--mint:#abf4d7;--gold:#ffc276;--panel:rgba(12,26,32,.91);color-scheme:dark;font:500 14px/1.4 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;color:#f5f8f7}
+*{box-sizing:border-box;user-select:none;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:#13212b;overflow:hidden}
+[hidden]{display:none!important}canvas,button{touch-action:none}canvas{display:block}
+#world,#big,section,#boot,#cockpit,#hood{position:fixed;inset:0;width:100%;height:100%}
+#boot,#menu{display:grid;place-items:center;background:#10222bd9;z-index:8}
+#boot{z-index:10;text-align:center;padding:25px}
+#hud,#touch,#toast{position:fixed;inset:0;pointer-events:none;z-index:2}#touch{display:none}
+header,nav,#meter,#dash,#hint,#gps,#tools,#legend,aside{position:absolute}
+button,input,select{font:inherit;color:inherit;border:0;border-radius:11px;padding:11px;background:#ffffff10;outline-offset:2px;accent-color:var(--mint)}
+button{pointer-events:auto;cursor:pointer;font-weight:600}button:hover,button:active,.active,.primary{background:var(--mint);color:#122c2e}button:disabled{opacity:.38;cursor:default}
+.glass,header,nav{background:var(--panel);box-shadow:0 8px 26px #08101c28;border-radius:18px;border:1px solid #ffffff23;backdrop-filter:blur(12px)}
+header,nav,.row,#tools,#stats,label,#touch,#touch>div{align-items:center;gap:7px}
+header,nav,.row,#tools,#stats,label,#touch>div{display:flex}
+header,nav{top:24px}header{left:26px;padding:10px 16px 10px 12px;font-size:17px;letter-spacing:1px;font-weight:900;font-style:italic}
+.mark{color:var(--mint);display:flex;margin-right:5px}.mark svg{width:29px;height:29px}
+svg{width:20px;height:20px;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;fill:none;display:block}
+small{display:block;font:600 10px/1.5 system-ui;letter-spacing:1.2px;color:#bdd0d4}i{color:var(--mint)}
+nav{right:26px;padding:5px;gap:1px}nav button,#tools button{background:transparent}
+#dash,#meter{bottom:26px;padding:10px}#dash{left:26px;width:212px;pointer-events:auto}
+#mini{width:100%;border-radius:11px;cursor:pointer}#street,#area{margin:6px 3px 0;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#area{margin-top:2px;letter-spacing:.35px}
+#meter{right:26px;padding:13px 18px;width:200px;font-variant-numeric:tabular-nums}
+#meter>div:first-child{display:flex;gap:9px;align-items:center}#speed{font:italic 800 49px/1 system-ui;letter-spacing:-3px;flex:1;text-align:right}#gear{padding:4px 10px;background:var(--mint);border-radius:7px;color:#142429;font-size:17px}
+.bar{height:4px;border-radius:4px;background:#ffffff31;overflow:hidden;margin:10px 0}#rev{background:var(--mint);height:100%}#stats{font-size:11px;color:#deebee}
+#hint,#toast,#gps{left:50%;transform:translateX(-50%);width:max-content;max-width:85vw;padding:11px 18px;text-align:center}
+#hint{bottom:26px;font-size:12px;transition:opacity 1s}#toast{inset:18% auto auto 50%;z-index:9}
+#gps{top:24px}#turn{color:var(--mint);font-size:17px}#remain{display:block;font-size:12px}
+section{z-index:5}aside{left:22px;top:22px;padding:16px;width:320px;display:flex;flex-direction:column;gap:9px;max-height:calc(100% - 44px)}
+.row,#stats,label{justify-content:space-between}h2{font-size:21px;letter-spacing:-.6px;margin:0}
+.row button{flex:1}h2+button{flex:none!important}#search{user-select:text;min-height:42px;font-size:16px}input::placeholder{color:#a5b6b9}
+#results,main{overflow:auto;overscroll-behavior:contain}#results{max-height:34vh;min-height:40px}
+#results button{display:block;width:100%;text-align:left;margin-bottom:3px;background:transparent;font-size:13px}
+#results button:hover,#results button.selected{background:#ffffff18;color:var(--mint)}#results small{color:#a5c4c6;font-weight:500;letter-spacing:.2px}#details{font-size:12px;color:var(--mint);padding:5px;white-space:pre-line}
+#tools{top:22px;right:22px;padding:5px;flex-direction:column}#tools button{width:100%;font-size:12px}#legend{right:22px;bottom:22px;font-size:12px;padding:11px 16px;line-height:1.8}#legend span{color:var(--gold)}#legend b{color:#ccafff}a{color:#b1cdce}
+main{padding:22px;width:min(420px,96vw);max-height:96vh}label{min-height:40px;border-bottom:1px solid #ffffff14;padding:4px 0}main .row{margin:10px 0}p{font-size:12px;color:#becfd0}#perf{color:var(--mint)}
+#cockpit,#hood{pointer-events:none;overflow:hidden}#cockpit:before,#hood:before{content:'';position:absolute;bottom:-19vh;left:-5%;width:110%;height:37vh;background:linear-gradient(#4b5155,#181e24 18%,#0c1116);border-radius:40% 40% 0 0;border-top:4px solid #1b232a}
+#cockpit div{position:absolute;bottom:-18vmin;left:54%;width:43vmin;height:43vmin;border:4vmin solid #191f25;border-radius:100%;box-shadow:0 -3px 0 #57616a}
+#hood:before{bottom:-25vh;background:linear-gradient(#ff784d,#db3915 30%,#89150b);border-color:#ffa881}
+@media(pointer:coarse),(max-width:900px){
+ #hint{display:none}header,nav{top:10px}header{left:10px;font-size:12px;padding:7px}nav{right:10px;padding:2px}nav button{padding:9px}
+ #dash,#meter{bottom:93px;padding:6px}#dash{left:10px;width:138px;font-size:11px}#meter{right:10px;width:146px}#speed{font-size:32px}#gear{font-size:13px}#stats{font-size:9px}
+ #touch{display:flex;inset:auto 10px 15px;justify-content:space-between}#touch button{background:#13212cd0;border:1px solid #ffffff33;width:54px;height:60px}#touch .active{color:var(--mint)}
+ #gps{top:72px;font-size:11px;padding:6px 12px}#turn{font-size:13px}#legend{font-size:10px;right:8px;bottom:7px}#tools{right:8px;top:8px;gap:0}aside{left:8px;top:8px;width:272px;max-height:calc(100% - 16px);padding:10px;gap:5px}aside button,aside select{padding:7px}
+}
+@media(max-width:620px){
+ aside{inset:auto 6px 6px;width:auto;max-height:48%;font-size:12px}#results{max-height:11vh}#legend{bottom:50%;left:7px;right:auto;font-size:9px;padding:5px 8px}#tools button{padding:8px}h2{font-size:16px}#details{padding:0}
+}
+@media(max-height:500px){#dash{width:116px}#gps{top:10px}#legend{font-size:9px}aside{overflow:auto}#results{flex-shrink:0;height:70px}}
+#surveyInfo{position:absolute;top:105px;left:50%;transform:translateX(-50%);padding:8px 12px;max-width:90vw;width:max-content;font:11px/1.6 ui-monospace,monospace;text-align:center}
+#street::first-letter{text-transform:uppercase}
+@media(max-width:900px){#surveyInfo{top:134px;max-width:94vw;font-size:10px}}
+@media(pointer:coarse){#touch button.active{color:#13212c;background:var(--mint)}}

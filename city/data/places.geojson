@@ -1,0 +1,3064 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2522069,
+     22.8439654
+    ]
+   },
+   "properties": {
+    "name": "Dahod Railway Station",
+    "category": "Rail",
+    "x": -358.55,
+    "z": -893.18,
+    "source": "https://portal.dahodsmartcity.in/CitizenPortalApplication-Dahod/gu/node/118",
+    "status": "City portal point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2518906,
+     22.8467574
+    ]
+   },
+   "properties": {
+    "name": "St. Mary’s School",
+    "category": "Education",
+    "x": -391.02,
+    "z": -1202.37,
+    "source": "https://portal.dahodsmartcity.in/CitizenPortalApplication-Dahod/gu/node/118",
+    "status": "City portal point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2417079,
+     22.8553963
+    ]
+   },
+   "properties": {
+    "name": "Government Engineering College",
+    "category": "Education",
+    "x": -1436.23,
+    "z": -2159.05,
+    "source": "https://portal.dahodsmartcity.in/CitizenPortalApplication-Dahod/gu/node/118",
+    "status": "City portal point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2458734,
+     22.8376442
+    ]
+   },
+   "properties": {
+    "name": "Chab Talav",
+    "category": "Water",
+    "x": -1008.66,
+    "z": -193.16,
+    "source": "https://portal.dahodsmartcity.in/CitizenPortalApplication-Dahod/gu/node/118",
+    "status": "City portal point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2556823,
+     22.8358786
+    ]
+   },
+   "properties": {
+    "name": "Dahod · centre",
+    "category": "Town",
+    "x": -1.82,
+    "z": 2.37,
+    "source": "node/245710073",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2640018,
+     22.8305626
+    ]
+   },
+   "properties": {
+    "name": "Bus station · central",
+    "category": "Bus",
+    "x": 852.15,
+    "z": 591.07,
+    "source": "node/1068857962",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2772967,
+     22.8219942
+    ]
+   },
+   "properties": {
+    "name": "Bus station · east",
+    "category": "Bus",
+    "x": 2216.82,
+    "z": 1539.95,
+    "source": "node/4994951527",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2254894,
+     22.8118295
+    ]
+   },
+   "properties": {
+    "name": "Zydus Medical College Dahod",
+    "category": "Health",
+    "x": -3101,
+    "z": 2665.61,
+    "source": "node/5867099285",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.303863,
+     22.8538185
+    ]
+   },
+   "properties": {
+    "name": "Dhamarda station",
+    "category": "Rail",
+    "x": 4943.74,
+    "z": -1984.33,
+    "source": "node/6178341290",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2106241,
+     22.8631017
+    ]
+   },
+   "properties": {
+    "name": "Rentiya station",
+    "category": "Rail",
+    "x": -4626.86,
+    "z": -3012.36,
+    "source": "node/6178341291",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2512026,
+     22.840812
+    ]
+   },
+   "properties": {
+    "name": "Aditi Eye Hospital",
+    "category": "Health",
+    "x": -461.64,
+    "z": -543.96,
+    "source": "node/6968717493",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2742005,
+     22.8326249
+    ]
+   },
+   "properties": {
+    "name": "Urban Bank Hospital - Dahod",
+    "category": "Health",
+    "x": 1899,
+    "z": 362.69,
+    "source": "node/6969821601",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2513065,
+     22.8417365
+    ]
+   },
+   "properties": {
+    "name": "K K Surgical Hospital and Trauma Care Center",
+    "category": "Health",
+    "x": -450.98,
+    "z": -646.34,
+    "source": "node/6970854221",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2627859,
+     22.8347284
+    ]
+   },
+   "properties": {
+    "name": "Ashirwad Hospital",
+    "category": "Health",
+    "x": 727.34,
+    "z": 129.75,
+    "source": "node/6971032551",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.263528,
+     22.8337311
+    ]
+   },
+   "properties": {
+    "name": "Chirayu Hospital",
+    "category": "Health",
+    "x": 803.51,
+    "z": 240.19,
+    "source": "node/6971032563",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2615616,
+     22.8307543
+    ]
+   },
+   "properties": {
+    "name": "Thakor Hospital",
+    "category": "Health",
+    "x": 601.67,
+    "z": 569.84,
+    "source": "node/6971032568",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2522142,
+     22.8322742
+    ]
+   },
+   "properties": {
+    "name": "Zainab Nursing Home",
+    "category": "Health",
+    "x": -357.8,
+    "z": 401.53,
+    "source": "node/6971032573",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2630707,
+     22.830798
+    ]
+   },
+   "properties": {
+    "name": "Nayak Hospital, Dahod",
+    "category": "Health",
+    "x": 756.57,
+    "z": 565,
+    "source": "node/6971032578",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2498737,
+     22.8414719
+    ]
+   },
+   "properties": {
+    "name": "Kaizar Medical Nursing Home",
+    "category": "Health",
+    "x": -598.05,
+    "z": -617.04,
+    "source": "node/6971032583",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2529216,
+     22.8394146
+    ]
+   },
+   "properties": {
+    "name": "Singh Hospital, Dahod",
+    "category": "Health",
+    "x": -285.19,
+    "z": -389.21,
+    "source": "node/6971032588",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.261924,
+     22.8320736
+    ]
+   },
+   "properties": {
+    "name": "Shraddha Nursing Home",
+    "category": "Health",
+    "x": 638.87,
+    "z": 423.74,
+    "source": "node/6971032593",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2508467,
+     22.8416204
+    ]
+   },
+   "properties": {
+    "name": "Life Line Hospital, Dahod",
+    "category": "Health",
+    "x": -498.17,
+    "z": -633.49,
+    "source": "node/6971032598",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2560741,
+     22.8352996
+    ]
+   },
+   "properties": {
+    "name": "Santokbai Children and Maternity Home",
+    "category": "Health",
+    "x": 38.4,
+    "z": 66.49,
+    "source": "node/6975078044",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2593464,
+     22.8342997
+    ]
+   },
+   "properties": {
+    "name": "Labana Hospital",
+    "category": "Health",
+    "x": 374.29,
+    "z": 177.22,
+    "source": "node/6975096599",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2497012,
+     22.8407922
+    ]
+   },
+   "properties": {
+    "name": "Noor Eye Hospital",
+    "category": "Health",
+    "x": -615.75,
+    "z": -541.77,
+    "source": "node/6975599310",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2623961,
+     22.832175
+    ]
+   },
+   "properties": {
+    "name": "Gandhi Children Hospital",
+    "category": "Health",
+    "x": 687.33,
+    "z": 412.51,
+    "source": "node/6975868114",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2613366,
+     22.8419392
+    ]
+   },
+   "properties": {
+    "name": "Drashti Netralaya",
+    "category": "Health",
+    "x": 578.57,
+    "z": -668.79,
+    "source": "node/6975868237",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2436622,
+     22.8314142
+    ]
+   },
+   "properties": {
+    "name": "Vasudev Surgical Hospital",
+    "category": "Health",
+    "x": -1235.63,
+    "z": 496.77,
+    "source": "node/6977128098",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2642441,
+     22.832264
+    ]
+   },
+   "properties": {
+    "name": "Mangalam Hospital, Dahod",
+    "category": "Health",
+    "x": 877.02,
+    "z": 402.66,
+    "source": "node/6977128123",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2501129,
+     22.8415251
+    ]
+   },
+   "properties": {
+    "name": "Shubham Hospital, Dahod",
+    "category": "Health",
+    "x": -573.49,
+    "z": -622.93,
+    "source": "node/6978689379",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2640007,
+     22.8357977
+    ]
+   },
+   "properties": {
+    "name": "Parth Nursing Home",
+    "category": "Health",
+    "x": 852.03,
+    "z": 11.33,
+    "source": "node/6978692872",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.256331,
+     22.8352631
+    ]
+   },
+   "properties": {
+    "name": "Sarvoday Children Hospital And Neonatal Care Cente",
+    "category": "Health",
+    "x": 64.77,
+    "z": 70.53,
+    "source": "node/6978702826",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2491996,
+     22.8419312
+    ]
+   },
+   "properties": {
+    "name": "Maher Hospital, Dahod",
+    "category": "Health",
+    "x": -667.24,
+    "z": -667.91,
+    "source": "node/6980252867",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2506427,
+     22.8416141
+    ]
+   },
+   "properties": {
+    "name": "Mehta Clinic, Dahod",
+    "category": "Health",
+    "x": -519.11,
+    "z": -632.79,
+    "source": "node/6981476642",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2524277,
+     22.8414732
+    ]
+   },
+   "properties": {
+    "name": "Mahavir Hospital, Dahod",
+    "category": "Health",
+    "x": -335.89,
+    "z": -617.19,
+    "source": "node/6981507232",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2615418,
+     22.841053
+    ]
+   },
+   "properties": {
+    "name": "Navadha Hospital",
+    "category": "Health",
+    "x": 599.64,
+    "z": -570.65,
+    "source": "node/6981610970",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2526905,
+     22.8394636
+    ]
+   },
+   "properties": {
+    "name": "Zaveri Nursing Home, Dahod",
+    "category": "Health",
+    "x": -308.91,
+    "z": -394.64,
+    "source": "node/6982010302",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2627314,
+     22.8346742
+    ]
+   },
+   "properties": {
+    "name": "Nu Hope Test Tube Baby, Infertility and Endoscopy Centre",
+    "category": "Health",
+    "x": 721.75,
+    "z": 135.75,
+    "source": "node/6982010312",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2503583,
+     22.8410493
+    ]
+   },
+   "properties": {
+    "name": "L. D. Hospital",
+    "category": "Health",
+    "x": -548.3,
+    "z": -570.24,
+    "source": "node/6982023809",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2503302,
+     22.8389717
+    ]
+   },
+   "properties": {
+    "name": "Soni Hospital, Dahod",
+    "category": "Health",
+    "x": -551.19,
+    "z": -340.17,
+    "source": "node/6982528018",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2625517,
+     22.8318042
+    ]
+   },
+   "properties": {
+    "name": "Ankit Hospital",
+    "category": "Health",
+    "x": 703.3,
+    "z": 453.58,
+    "source": "node/6983498154",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2688019,
+     22.835019
+    ]
+   },
+   "properties": {
+    "name": "Bhavna Hospital",
+    "category": "Health",
+    "x": 1344.86,
+    "z": 97.56,
+    "source": "node/6986945349",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2499976,
+     22.8415425
+    ]
+   },
+   "properties": {
+    "name": "Saifee Orthopaedic Hospital",
+    "category": "Health",
+    "x": -585.33,
+    "z": -624.86,
+    "source": "node/6990833057",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2563679,
+     22.836802
+    ]
+   },
+   "properties": {
+    "name": "General Hospital, Dahod",
+    "category": "Health",
+    "x": 68.56,
+    "z": -99.89,
+    "source": "node/7165606767",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.238274,
+     22.835775
+    ]
+   },
+   "properties": {
+    "name": "W R Secondary Hospital",
+    "category": "Health",
+    "x": -1788.71,
+    "z": 13.84,
+    "source": "node/7864681818",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.247414,
+     22.850849
+    ]
+   },
+   "properties": {
+    "name": "Janani Hospital",
+    "category": "Health",
+    "x": -850.53,
+    "z": -1655.48,
+    "source": "node/7864681820",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.258234,
+     22.8342878
+    ]
+   },
+   "properties": {
+    "name": "Amandeep Hospital",
+    "category": "Health",
+    "x": 260.11,
+    "z": 178.54,
+    "source": "node/7864681821",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2542466,
+     22.837847
+    ]
+   },
+   "properties": {
+    "name": "Dr. Y M Bharpoda Hospital",
+    "category": "Health",
+    "x": -149.19,
+    "z": -215.61,
+    "source": "node/7864681822",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.253776,
+     22.82955
+    ]
+   },
+   "properties": {
+    "name": "Dahod Dental Clinic",
+    "category": "Health",
+    "x": -197.49,
+    "z": 703.21,
+    "source": "node/7864681823",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2496029,
+     22.8388685
+    ]
+   },
+   "properties": {
+    "name": "Apollo Physiotherapy Clinic",
+    "category": "Health",
+    "x": -625.84,
+    "z": -328.74,
+    "source": "node/7864681824",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.249852,
+     22.8414
+    ]
+   },
+   "properties": {
+    "name": "Manshlok EYE Hospital",
+    "category": "Health",
+    "x": -600.27,
+    "z": -609.08,
+    "source": "node/7864681825",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2651774,
+     22.8465476
+    ]
+   },
+   "properties": {
+    "name": "Drashti Nethralaya Eye Hospital",
+    "category": "Health",
+    "x": 972.82,
+    "z": -1179.13,
+    "source": "node/7864681826",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2503257,
+     22.8408552
+    ]
+   },
+   "properties": {
+    "name": "Chintan Neuro and Pain Physiotherapy Clinic",
+    "category": "Health",
+    "x": -551.65,
+    "z": -548.75,
+    "source": "node/7864681828",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2497241,
+     22.8412432
+    ]
+   },
+   "properties": {
+    "name": "Mufaddal Dental Clinic",
+    "category": "Health",
+    "x": -613.4,
+    "z": -591.72,
+    "source": "node/7864681829",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2616344,
+     22.8296961
+    ]
+   },
+   "properties": {
+    "name": "Dr Labana Child Care Centre",
+    "category": "Health",
+    "x": 609.14,
+    "z": 687.03,
+    "source": "node/7864681830",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2601351,
+     22.832141
+    ]
+   },
+   "properties": {
+    "name": "Dhwani Hospital",
+    "category": "Health",
+    "x": 455.25,
+    "z": 416.28,
+    "source": "node/7864681832",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2436252,
+     22.8314399
+    ]
+   },
+   "properties": {
+    "name": "Dr. Pankaj Joshi",
+    "category": "Health",
+    "x": -1239.43,
+    "z": 493.92,
+    "source": "node/7864681833",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.250887,
+     22.8312308
+    ]
+   },
+   "properties": {
+    "name": "Kohinoor Ora Max and Dental Clinic",
+    "category": "Health",
+    "x": -494.04,
+    "z": 517.08,
+    "source": "node/7864681834",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2532066,
+     22.8403853
+    ]
+   },
+   "properties": {
+    "name": "Uma Gynec Hospital, Dahod",
+    "category": "Health",
+    "x": -255.94,
+    "z": -496.71,
+    "source": "node/7864681835",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2560979,
+     22.8350731
+    ]
+   },
+   "properties": {
+    "name": "Dr.Salim Shaikh Sarvoday Children Hospital",
+    "category": "Health",
+    "x": 40.84,
+    "z": 91.57,
+    "source": "node/7864681836",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2507964,
+     22.841653
+    ]
+   },
+   "properties": {
+    "name": "Shifa Dental Clinic",
+    "category": "Health",
+    "x": -503.34,
+    "z": -637.1,
+    "source": "node/7864681837",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.249583,
+     22.840727
+    ]
+   },
+   "properties": {
+    "name": "Amardeep Surgical Hospital",
+    "category": "Health",
+    "x": -627.89,
+    "z": -534.55,
+    "source": "node/7864681838",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2579796,
+     22.8341635
+    ]
+   },
+   "properties": {
+    "name": "Raj Dental Clinic",
+    "category": "Health",
+    "x": 233.99,
+    "z": 192.3,
+    "source": "node/7864681839",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.250901,
+     22.841201
+    ]
+   },
+   "properties": {
+    "name": "Swastik Dental Clinic",
+    "category": "Health",
+    "x": -492.6,
+    "z": -587.04,
+    "source": "node/7864681840",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.249555,
+     22.840783
+    ]
+   },
+   "properties": {
+    "name": "Dr. Agam Gargiya",
+    "category": "Health",
+    "x": -630.76,
+    "z": -540.75,
+    "source": "node/7864681841",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2604648,
+     22.8228775
+    ]
+   },
+   "properties": {
+    "name": "Shailesh Surgical and Laproscopic Hospital",
+    "category": "Health",
+    "x": 489.09,
+    "z": 1442.13,
+    "source": "node/7864681842",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2512962,
+     22.842686
+    ]
+   },
+   "properties": {
+    "name": "Killol Children Hospital",
+    "category": "Health",
+    "x": -452.03,
+    "z": -751.49,
+    "source": "node/7864681843",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2600868,
+     22.8344801
+    ]
+   },
+   "properties": {
+    "name": "Hada Orthopaedic and Dental Hospital",
+    "category": "Health",
+    "x": 450.29,
+    "z": 157.24,
+    "source": "node/7864681844",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2629494,
+     22.8348304
+    ]
+   },
+   "properties": {
+    "name": "Nu Hope IVF Clinic",
+    "category": "Health",
+    "x": 744.12,
+    "z": 118.45,
+    "source": "node/7864681845",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2548493,
+     22.8330775
+    ]
+   },
+   "properties": {
+    "name": "Eye Care Centre",
+    "category": "Health",
+    "x": -87.32,
+    "z": 312.57,
+    "source": "node/7864681846",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.249919,
+     22.841405
+    ]
+   },
+   "properties": {
+    "name": "Om Hospital",
+    "category": "Health",
+    "x": -593.4,
+    "z": -609.63,
+    "source": "node/7864681847",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2573149,
+     22.8345416
+    ]
+   },
+   "properties": {
+    "name": "Shubham Dental Care & Implant Centre",
+    "category": "Health",
+    "x": 165.76,
+    "z": 150.43,
+    "source": "node/7864681849",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.250864,
+     22.841587
+    ]
+   },
+   "properties": {
+    "name": "Divyanshi Skin & Cosmetic Clinic",
+    "category": "Health",
+    "x": -496.4,
+    "z": -629.79,
+    "source": "node/7864681850",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.253436,
+     22.832379
+    ]
+   },
+   "properties": {
+    "name": "Smile Dental Care",
+    "category": "Health",
+    "x": -232.39,
+    "z": 389.92,
+    "source": "node/7864681851",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2254841,
+     22.8096055
+    ]
+   },
+   "properties": {
+    "name": "Zydus Medical College and Hospital",
+    "category": "Health",
+    "x": -3101.54,
+    "z": 2911.9,
+    "source": "node/7864681852",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2580764,
+     22.8337855
+    ]
+   },
+   "properties": {
+    "name": "Shreeji Dental Care",
+    "category": "Health",
+    "x": 243.93,
+    "z": 234.16,
+    "source": "node/7864681853",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.250516,
+     22.843132
+    ]
+   },
+   "properties": {
+    "name": "Hussain Clinic",
+    "category": "Health",
+    "x": -532.12,
+    "z": -800.88,
+    "source": "node/7864681854",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.252643,
+     22.8404601
+    ]
+   },
+   "properties": {
+    "name": "Chetali Hospital",
+    "category": "Health",
+    "x": -313.79,
+    "z": -504.99,
+    "source": "node/7864681855",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2592507,
+     22.8283461
+    ]
+   },
+   "properties": {
+    "name": "Fakri Hospital",
+    "category": "Health",
+    "x": 364.47,
+    "z": 836.53,
+    "source": "node/7864681856",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.255745,
+     22.830961
+    ]
+   },
+   "properties": {
+    "name": "Izhar Clinic",
+    "category": "Health",
+    "x": 4.62,
+    "z": 546.95,
+    "source": "node/7864681857",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.250098,
+     22.8414675
+    ]
+   },
+   "properties": {
+    "name": "Manshlok Xray and Sonography Clinic & Eye Hospital",
+    "category": "Health",
+    "x": -575.02,
+    "z": -616.55,
+    "source": "node/7864681858",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.268333,
+     22.83528
+    ]
+   },
+   "properties": {
+    "name": "Prakruti Physiotherapy & Rehablitation Centre",
+    "category": "Health",
+    "x": 1296.73,
+    "z": 68.66,
+    "source": "node/7864681859",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2607875,
+     22.8320997
+    ]
+   },
+   "properties": {
+    "name": "Shradhdha hospital",
+    "category": "Health",
+    "x": 522.21,
+    "z": 420.85,
+    "source": "node/7864681860",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2578877,
+     22.8343304
+    ]
+   },
+   "properties": {
+    "name": "Mallav Orthopaedic & Joint Replacement Centre",
+    "category": "Health",
+    "x": 224.56,
+    "z": 173.82,
+    "source": "node/7864681861",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2526247,
+     22.8398342
+    ]
+   },
+   "properties": {
+    "name": "Priyal Skin Care",
+    "category": "Health",
+    "x": -315.67,
+    "z": -435.68,
+    "source": "node/7864681862",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.234827,
+     22.846102
+    ]
+   },
+   "properties": {
+    "name": "Civil Hospital",
+    "category": "Health",
+    "x": -2142.53,
+    "z": -1129.79,
+    "source": "node/7864681863",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2877075,
+     22.8817047
+    ]
+   },
+   "properties": {
+    "name": "Jennie Clinic",
+    "category": "Health",
+    "x": 3285.44,
+    "z": -5072.49,
+    "source": "node/7864681864",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.250766,
+     22.8470695
+    ]
+   },
+   "properties": {
+    "name": "Mission Hospital",
+    "category": "Health",
+    "x": -506.46,
+    "z": -1236.93,
+    "source": "node/7864681865",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.263498,
+     22.8318741
+    ]
+   },
+   "properties": {
+    "name": "Hospital, Infertility, IVF and Laparoscopy Centre",
+    "category": "Health",
+    "x": 800.43,
+    "z": 445.84,
+    "source": "node/7864681866",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2563615,
+     22.8363036
+    ]
+   },
+   "properties": {
+    "name": "Cottage Hospital",
+    "category": "Health",
+    "x": 67.9,
+    "z": -44.7,
+    "source": "node/7864681867",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2517314,
+     22.8418113
+    ]
+   },
+   "properties": {
+    "name": "Twisha Children's Hospital",
+    "category": "Health",
+    "x": -407.36,
+    "z": -654.63,
+    "source": "node/7864681868",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2503255,
+     22.8409191
+    ]
+   },
+   "properties": {
+    "name": "LD Hospital",
+    "category": "Health",
+    "x": -551.67,
+    "z": -555.82,
+    "source": "node/7864681869",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2621286,
+     22.8450725
+    ]
+   },
+   "properties": {
+    "name": "Aum Dental Clinic and Implant Centre",
+    "category": "Health",
+    "x": 659.87,
+    "z": -1015.78,
+    "source": "node/7864681870",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2498155,
+     22.8432747
+    ]
+   },
+   "properties": {
+    "name": "Burhani Care Clinic",
+    "category": "Health",
+    "x": -604.02,
+    "z": -816.69,
+    "source": "node/7864681871",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2559812,
+     22.8362133
+    ]
+   },
+   "properties": {
+    "name": "Government Hospital",
+    "category": "Health",
+    "x": 28.86,
+    "z": -34.7,
+    "source": "node/7864681872",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2456893,
+     22.8536928
+    ]
+   },
+   "properties": {
+    "name": "Sameer Orthopaedic Hospital",
+    "category": "Health",
+    "x": -1027.56,
+    "z": -1970.41,
+    "source": "node/7864681873",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.250894,
+     22.840814
+    ]
+   },
+   "properties": {
+    "name": "Chaturvedi Hospital",
+    "category": "Health",
+    "x": -493.32,
+    "z": -544.18,
+    "source": "node/7864681875",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2401031,
+     22.8309932
+    ]
+   },
+   "properties": {
+    "name": "Aarogya Kendra",
+    "category": "Health",
+    "x": -1600.96,
+    "z": 543.39,
+    "source": "node/7864681876",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2749299,
+     22.8406592
+    ]
+   },
+   "properties": {
+    "name": "Padwal Woman Hospital",
+    "category": "Health",
+    "x": 1973.87,
+    "z": -527.04,
+    "source": "node/7864681877",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2629073,
+     22.8343402
+    ]
+   },
+   "properties": {
+    "name": "Charak Clinic",
+    "category": "Health",
+    "x": 739.8,
+    "z": 172.73,
+    "source": "node/7864681878",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.250462,
+     22.8412835
+    ]
+   },
+   "properties": {
+    "name": "Dr. Juzar Limdiwala",
+    "category": "Health",
+    "x": -537.66,
+    "z": -596.18,
+    "source": "node/7864681879",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2606135,
+     22.8306306
+    ]
+   },
+   "properties": {
+    "name": "Shushilaben Children Hospital",
+    "category": "Health",
+    "x": 504.35,
+    "z": 583.54,
+    "source": "node/7864681880",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2499295,
+     22.8408527
+    ]
+   },
+   "properties": {
+    "name": "Vihan Hospital",
+    "category": "Health",
+    "x": -592.32,
+    "z": -548.47,
+    "source": "node/7864681881",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.245521,
+     22.85054
+    ]
+   },
+   "properties": {
+    "name": "Chest Hospital",
+    "category": "Health",
+    "x": -1044.83,
+    "z": -1621.26,
+    "source": "node/7864681882",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2621738,
+     22.8452892
+    ]
+   },
+   "properties": {
+    "name": "New life Hospital",
+    "category": "Health",
+    "x": 664.51,
+    "z": -1039.78,
+    "source": "node/7864681883",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2677328,
+     22.8481266
+    ]
+   },
+   "properties": {
+    "name": "Dashama Mandir",
+    "category": "Health",
+    "x": 1235.12,
+    "z": -1353.99,
+    "source": "node/7864681884",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.24987,
+     22.841274
+    ]
+   },
+   "properties": {
+    "name": "Maher Hospital",
+    "category": "Health",
+    "x": -598.43,
+    "z": -595.13,
+    "source": "node/7864681885",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2547565,
+     22.8339985
+    ]
+   },
+   "properties": {
+    "name": "Saifee Hospital",
+    "category": "Health",
+    "x": -96.85,
+    "z": 210.58,
+    "source": "node/7864681886",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2568562,
+     22.8349289
+    ]
+   },
+   "properties": {
+    "name": "Samrapan Dental Clinic",
+    "category": "Health",
+    "x": 118.68,
+    "z": 107.54,
+    "source": "node/7864681887",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.251395,
+     22.839501
+    ]
+   },
+   "properties": {
+    "name": "Dahod Imaging Centre",
+    "category": "Health",
+    "x": -441.89,
+    "z": -398.78,
+    "source": "node/7864681888",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2551709,
+     22.8459446
+    ]
+   },
+   "properties": {
+    "name": "Saif Imitation and Cosmetics",
+    "category": "Shop",
+    "x": -54.31,
+    "z": -1112.36,
+    "source": "node/14045655097",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2470201,
+     22.8316828
+    ]
+   },
+   "properties": {
+    "name": "Burhani Furniture And Toys",
+    "category": "Shop",
+    "x": -890.96,
+    "z": 467.02,
+    "source": "node/14114039290",
+    "status": "OSM point",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2396125,
+     22.82097
+    ]
+   },
+   "properties": {
+    "name": "Dahod Bypass",
+    "category": "Road",
+    "x": -1651.32,
+    "z": 1653.37,
+    "source": "way/92005864",
+    "status": "OSM way · descriptive label",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2423223,
+     22.8633532
+    ]
+   },
+   "properties": {
+    "name": "Raj Food Products",
+    "category": "Place",
+    "x": -1373.17,
+    "z": -3040.21,
+    "source": "way/156318887",
+    "status": "OSM area · centre estimated",
+    "geometry": "polygon"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2434574,
+     22.8210723
+    ]
+   },
+   "properties": {
+    "name": "Dahod Bypass bridge",
+    "category": "Crossing",
+    "x": -1256.65,
+    "z": 1642.05,
+    "source": "way/216595207",
+    "status": "OSM way · descriptive label",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2509189,
+     22.8216311
+    ]
+   },
+   "properties": {
+    "name": "Dahod Bypass",
+    "category": "Road",
+    "x": -490.76,
+    "z": 1580.16,
+    "source": "way/216595208",
+    "status": "OSM way · descriptive label",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2950332,
+     22.8123623
+    ]
+   },
+   "properties": {
+    "name": "NH47 bridge",
+    "category": "Crossing",
+    "x": 4037.4,
+    "z": 2606.6,
+    "source": "way/216595219",
+    "status": "OSM way · descriptive label",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2612222,
+     22.8280395
+    ]
+   },
+   "properties": {
+    "name": "primary bridge",
+    "category": "Crossing",
+    "x": 566.83,
+    "z": 870.48,
+    "source": "way/216933069",
+    "status": "OSM way · descriptive label",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2495666,
+     22.8443443
+    ]
+   },
+   "properties": {
+    "name": "Jhalod Road overbridge",
+    "category": "Crossing",
+    "x": -629.57,
+    "z": -935.14,
+    "source": "way/216933076",
+    "status": "OSM structure · local name inferred",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2667343,
+     22.8234127
+    ]
+   },
+   "properties": {
+    "name": "Dahod Bypass",
+    "category": "Road",
+    "x": 1132.63,
+    "z": 1382.87,
+    "source": "way/455486666",
+    "status": "OSM way · descriptive label",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2950382,
+     22.8125467
+    ]
+   },
+   "properties": {
+    "name": "NH47 bridge",
+    "category": "Crossing",
+    "x": 4037.91,
+    "z": 2586.19,
+    "source": "way/455486669",
+    "status": "OSM way · descriptive label",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2608024,
+     22.8225502
+    ]
+   },
+   "properties": {
+    "name": "Dahod Bypass",
+    "category": "Road",
+    "x": 523.74,
+    "z": 1478.38,
+    "source": "way/566631566",
+    "status": "OSM way · descriptive label",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2886613,
+     22.8430785
+    ]
+   },
+   "properties": {
+    "name": "secondary bridge",
+    "category": "Crossing",
+    "x": 3383.35,
+    "z": -794.96,
+    "source": "way/626427350",
+    "status": "OSM way · descriptive label",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.28599,
+     22.8291995
+    ]
+   },
+   "properties": {
+    "name": "tertiary bridge",
+    "category": "Crossing",
+    "x": 3109.15,
+    "z": 742.02,
+    "source": "way/632518708",
+    "status": "OSM way · descriptive label",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2620707,
+     22.8431105
+    ]
+   },
+   "properties": {
+    "name": "Chakaliya Road underbridge",
+    "category": "Crossing",
+    "x": 653.93,
+    "z": -798.5,
+    "source": "way/632538368",
+    "status": "OSM structure · local name inferred",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2376735,
+     22.8512091
+    ]
+   },
+   "properties": {
+    "name": "unclassified underpass",
+    "category": "Crossing",
+    "x": -1850.35,
+    "z": -1695.36,
+    "source": "way/632828826",
+    "status": "OSM way · descriptive label",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2124248,
+     22.8624328
+    ]
+   },
+   "properties": {
+    "name": "unclassified underpass",
+    "category": "Crossing",
+    "x": -4442.03,
+    "z": -2938.29,
+    "source": "way/632828834",
+    "status": "OSM way · descriptive label",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2451725,
+     22.8384811
+    ]
+   },
+   "properties": {
+    "name": "unclassified bridge",
+    "category": "Crossing",
+    "x": -1080.61,
+    "z": -285.84,
+    "source": "way/632832232",
+    "status": "OSM way · descriptive label",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2434937,
+     22.8212881
+    ]
+   },
+   "properties": {
+    "name": "NH47 / NH56 bridge",
+    "category": "Crossing",
+    "x": -1252.93,
+    "z": 1618.15,
+    "source": "way/633256200",
+    "status": "OSM way · descriptive label",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2529977,
+     22.8270036
+    ]
+   },
+   "properties": {
+    "name": "tertiary bridge",
+    "category": "Crossing",
+    "x": -277.38,
+    "z": 985.2,
+    "source": "way/633256203",
+    "status": "OSM way · descriptive label",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2617519,
+     22.8282955
+    ]
+   },
+   "properties": {
+    "name": "tertiary bridge",
+    "category": "Crossing",
+    "x": 621.2,
+    "z": 842.14,
+    "source": "way/633256207",
+    "status": "OSM way · descriptive label",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2702777,
+     22.8322172
+    ]
+   },
+   "properties": {
+    "name": "primary bridge",
+    "category": "Crossing",
+    "x": 1496.34,
+    "z": 407.84,
+    "source": "way/633256213",
+    "status": "OSM way · descriptive label",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.269011,
+     22.8445238
+    ]
+   },
+   "properties": {
+    "name": "unclassified underpass",
+    "category": "Crossing",
+    "x": 1366.32,
+    "z": -955.01,
+    "source": "way/633375354",
+    "status": "OSM way · descriptive label",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.269218,
+     22.8437235
+    ]
+   },
+   "properties": {
+    "name": "unclassified underpass",
+    "category": "Crossing",
+    "x": 1387.57,
+    "z": -866.39,
+    "source": "way/633375360",
+    "status": "OSM way · descriptive label",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.261782,
+     22.8358947
+    ]
+   },
+   "properties": {
+    "name": "park",
+    "category": "Recreation",
+    "x": 624.29,
+    "z": 0.59,
+    "source": "way/634125024",
+    "status": "OSM area · centre estimated",
+    "geometry": "polygon"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2622261,
+     22.8226301
+    ]
+   },
+   "properties": {
+    "name": "Dahod Bypass",
+    "category": "Road",
+    "x": 669.88,
+    "z": 1469.53,
+    "source": "way/635226362",
+    "status": "OSM way · descriptive label",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2620262,
+     22.8226505
+    ]
+   },
+   "properties": {
+    "name": "NH56 bridge",
+    "category": "Crossing",
+    "x": 649.36,
+    "z": 1467.27,
+    "source": "way/635226370",
+    "status": "OSM way · descriptive label",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2046068,
+     22.8665559
+    ]
+   },
+   "properties": {
+    "name": "tertiary bridge",
+    "category": "Crossing",
+    "x": -5244.51,
+    "z": -3394.89,
+    "source": "way/647730838",
+    "status": "OSM way · descriptive label",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2591818,
+     22.8222149
+    ]
+   },
+   "properties": {
+    "name": "Dahod Bypass",
+    "category": "Road",
+    "x": 357.39,
+    "z": 1515.51,
+    "source": "way/673182275",
+    "status": "OSM way · descriptive label",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2707736,
+     22.8237098
+    ]
+   },
+   "properties": {
+    "name": "Dahod Bypass",
+    "category": "Road",
+    "x": 1547.25,
+    "z": 1349.96,
+    "source": "way/673182276",
+    "status": "OSM way · descriptive label",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2171783,
+     22.8613368
+    ]
+   },
+   "properties": {
+    "name": "NH56 bridge",
+    "category": "Crossing",
+    "x": -3954.1,
+    "z": -2816.91,
+    "source": "way/975136927",
+    "status": "OSM way · descriptive label",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.3040018,
+     22.8542737
+    ]
+   },
+   "properties": {
+    "name": "unclassified underpass",
+    "category": "Crossing",
+    "x": 4957.99,
+    "z": -2034.74,
+    "source": "way/975136990",
+    "status": "OSM way · descriptive label",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.3012677,
+     22.8505533
+    ]
+   },
+   "properties": {
+    "name": "unclassified underpass",
+    "category": "Crossing",
+    "x": 4677.34,
+    "z": -1622.73,
+    "source": "way/975137021",
+    "status": "OSM way · descriptive label",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2038214,
+     22.8656229
+    ]
+   },
+   "properties": {
+    "name": "unclassified underpass",
+    "category": "Crossing",
+    "x": -5325.13,
+    "z": -3291.56,
+    "source": "way/975137188",
+    "status": "OSM way · descriptive label",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.3059341,
+     22.8563223
+    ]
+   },
+   "properties": {
+    "name": "unclassified underpass",
+    "category": "Crossing",
+    "x": 5156.33,
+    "z": -2261.6,
+    "source": "way/975137313",
+    "status": "OSM way · descriptive label",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2443012,
+     22.8430513
+    ]
+   },
+   "properties": {
+    "name": "tertiary bridge",
+    "category": "Crossing",
+    "x": -1170.04,
+    "z": -791.95,
+    "source": "way/977932970",
+    "status": "OSM way · descriptive label",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2393794,
+     22.848618
+    ]
+   },
+   "properties": {
+    "name": "service bridge",
+    "category": "Crossing",
+    "x": -1675.25,
+    "z": -1408.41,
+    "source": "way/977932978",
+    "status": "OSM way · descriptive label",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2402203,
+     22.8484004
+    ]
+   },
+   "properties": {
+    "name": "residential bridge",
+    "category": "Crossing",
+    "x": -1588.93,
+    "z": -1384.32,
+    "source": "way/977932982",
+    "status": "OSM way · descriptive label",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2375327,
+     22.8510608
+    ]
+   },
+   "properties": {
+    "name": "unclassified bridge",
+    "category": "Crossing",
+    "x": -1864.8,
+    "z": -1678.93,
+    "source": "way/977932987",
+    "status": "OSM way · descriptive label",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2375092,
+     22.8489677
+    ]
+   },
+   "properties": {
+    "name": "unclassified bridge",
+    "category": "Crossing",
+    "x": -1867.21,
+    "z": -1447.14,
+    "source": "way/977932997",
+    "status": "OSM way · descriptive label",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2441292,
+     22.8394915
+    ]
+   },
+   "properties": {
+    "name": "stadium",
+    "category": "Recreation",
+    "x": -1187.7,
+    "z": -397.73,
+    "source": "way/977951930",
+    "status": "OSM area · centre estimated",
+    "geometry": "polygon"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2177024,
+     22.8630541
+    ]
+   },
+   "properties": {
+    "name": "NH56 bridge",
+    "category": "Crossing",
+    "x": -3900.3,
+    "z": -3007.09,
+    "source": "way/1051732191",
+    "status": "OSM way · descriptive label",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2034821,
+     22.8638969
+    ]
+   },
+   "properties": {
+    "name": "unclassified bridge",
+    "category": "Crossing",
+    "x": -5359.96,
+    "z": -3100.42,
+    "source": "way/1078741471",
+    "status": "OSM way · descriptive label",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2033372,
+     22.8643646
+    ]
+   },
+   "properties": {
+    "name": "unclassified bridge",
+    "category": "Crossing",
+    "x": -5374.83,
+    "z": -3152.22,
+    "source": "way/1078741473",
+    "status": "OSM way · descriptive label",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2720362,
+     22.8260291
+    ]
+   },
+   "properties": {
+    "name": "stadium",
+    "category": "Recreation",
+    "x": 1676.85,
+    "z": 1093.12,
+    "source": "way/1454625106",
+    "status": "OSM area · centre estimated",
+    "geometry": "polygon"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2717724,
+     22.8253411
+    ]
+   },
+   "properties": {
+    "name": "Sports Complex, Dahod",
+    "category": "Recreation",
+    "x": 1649.77,
+    "z": 1169.31,
+    "source": "way/1454625109",
+    "status": "OSM area · centre estimated",
+    "geometry": "polygon"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2637377,
+     22.8289911
+    ]
+   },
+   "properties": {
+    "name": "residential bridge",
+    "category": "Crossing",
+    "x": 825.04,
+    "z": 765.1,
+    "source": "way/1558831448",
+    "status": "OSM way · descriptive label",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2503043,
+     22.8721009
+    ]
+   },
+   "properties": {
+    "name": "Radha Soami Satsang Beas",
+    "category": "Place",
+    "x": -553.85,
+    "z": -4008.95,
+    "source": "way/1558831465",
+    "status": "OSM area · centre estimated",
+    "geometry": "polygon"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.213697,
+     22.8639819
+    ]
+   },
+   "properties": {
+    "name": "tertiary bridge",
+    "category": "Crossing",
+    "x": -4311.44,
+    "z": -3109.84,
+    "source": "way/1558831469",
+    "status": "OSM way · descriptive label",
+    "geometry": "line"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.2463772,
+     22.8456848
+    ]
+   },
+   "properties": {
+    "name": "Railway level crossing 1",
+    "category": "Rail",
+    "x": -956.95,
+    "z": -1083.59,
+    "source": "node/5455871470",
+    "status": "OSM crossing · gate simulated",
+    "geometry": "point"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     74.239651,
+     22.8485834
+    ]
+   },
+   "properties": {
+    "name": "Railway level crossing 2",
+    "category": "Rail",
+    "x": -1647.37,
+    "z": -1404.58,
+    "source": "node/5455871493",
+    "status": "OSM crossing · gate simulated",
+    "geometry": "point"
+   }
+  }
+ ]
+}

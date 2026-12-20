@@ -1,0 +1,35 @@
+Index + edge checks (ms) 465.1
+{
+  len: 371412.814527732,
+  edges: 56751,
+  nodes: 56124,
+  maximum: 0.08459790234843609,
+  hidden: 55,
+  roadConflicts: 0,
+  oneway: 56,
+  restricted: 10
+}
+bridge/tunnel ways [ 26, 9 ] [ 15, 0 ]
+non-node crossings 38 low clearance []
+Dahod Railway Station → Government Engineering College 2208 m 9 turns
+Chab Talav → Bus station · central 2629 m 16 turns
+Dahod · centre → St. Mary’s School 2134 m 7 turns
+Chakaliya Road underbridge → Jhalod Road overbridge 2022 m 3 turns
+Sports Complex, Dahod → Dahod Railway Station 3770 m 8 turns
+Rentiya station → Dhamarda station 12228 m 29 turns
+unreachable [] route med/p95 ms 3.99 8.78
+30/60/90/120/144 Hz, acceleration, reverse passed
+drive 216933076 progress 34 / 34 distance 198 last -618.2 -1031.0
+drive 632538368 progress 8 / 8 distance 38 last 653.8 -815.2
+drive 635226370 progress 10 / 10 distance 53 last 648.4 1442.9
+drive 632538370 progress 109 / 109 distance 707 last -988.5 -1012.0
+drive 566631566 progress 98 / 98 distance 649 last 842.4 1430.0
+drive 975136927 progress 22 / 22 distance 141 last -3937.3 -2882.9
+60000 ticks in ms 230.8
+Approach [ -450, -706 ] [ -745, -1310 ] progress 161 161 height 0 7 end -743.200144466571 -1305.8795580620515 0
+Approach [ 653, -665 ] [ 688, -979 ] progress 50 50 height -5.6 0 end 686.3496742250347 -974.8424580603053 0
+Approach [ 656, 1645 ] [ 683, 1260 ] progress 100 100 height 0 7 end 681.0099977573041 1252.6577366531244 0
+Old road points >30 cm from a new centreline 0 of 8794
+Routable metres 369824.0881314018
+Road-to-road and road-to-rail separations 38 5.6
+Underbridge sight line, road access and deck barrier checks passed
